@@ -1,0 +1,1 @@
+Host all files together on an HTTPS static host. Open index.html in Safari, tap Share, then Add to Home Screen. Open online once to cache the app. Barcode lookup and receipt OCR need internet. Export your V2 backup and import into V3 to transfer local inventory. No cloud sync is configured. iPhone installation has not been tested.
